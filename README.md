@@ -78,6 +78,8 @@ As a Claude Code plugin (hooks + skill):
 /plugin install session-keeper@lucas-tools
 ```
 
+Skill only (any agent): `npx skills add lucas-saldanha-werneck/session-keeper`
+
 The command-line tools and the launchd jobs:
 
 ```
