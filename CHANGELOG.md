@@ -2,6 +2,9 @@
 
 All notable changes to this project are documented here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.3.0] - 2026-12-06
+- Shorter skill, same behaviour: `skills/session-keeper/SKILL.md` went from 4,386 to about 3,000 characters. The step list, Prerequisites, Limitations, Troubleshooting and Examples are merged into the table and the rules. No command changed.
+
 ## [0.2.12] - 2026-11-25
 - T3 Code: `claude-restart` run inside a T3 Code thread schedules nothing (T3 Code owns the claude process and resumes idle sessions by itself) and explains how the new config loads there; `--yes` / `--now` exit 3. T3 variables inherited by a tmux pane or a process under a terminal do not count (the terminal wins). The Stop hook drops a restart marked for a T3 Code session, and a conversation whose claude is driven in SDK mode is never stopped or reopened in a terminal. `T3CODE_*` variables no longer leak into tmux sessions it starts.
 
